@@ -1,0 +1,31 @@
+pair_id,clause_text_a,clause_text_b,is_similar
+P001,The receiving party shall keep all confidential information strictly confidential.,Confidential information disclosed by either party must not be revealed to outsiders.,1
+P002,Either party may terminate this agreement with thirty days written notice.,This agreement may be ended by either side on thirty days notice.,1
+P003,The client shall pay invoices within thirty days.,Invoices are payable within thirty calendar days of receipt.,1
+P004,In no event shall either party be liable for consequential damages.,Neither party will be responsible for indirect or consequential damages.,1
+P005,This agreement shall be governed by New York law.,The laws of the State of New York govern this contract.,1
+P006,Any dispute shall first be submitted to mediation before arbitration.,Disputes must go to mediation prior to binding arbitration.,1
+P007,The supplier shall indemnify and hold harmless the customer.,Vendor must defend and indemnify the client against third party claims.,1
+P008,All intellectual property developed under this contract belongs to the client.,Work product IP created under this agreement is owned exclusively by customer.,1
+P009,Neither party is liable for delays caused by force majeure events.,Performance delays caused by natural disasters are excused.,1
+P010,Contractor shall not provide services to direct competitors for one year.,Consultant agrees to a one year non compete with named competitors.,1
+P011,The receiving party shall keep information confidential.,The client shall pay invoices within thirty days.,0
+P012,Either party may terminate with notice for material breach.,This agreement is governed by California law.,0
+P013,Late payments shall incur one percent monthly interest.,Disputes are resolved through arbitration under AAA rules.,0
+P014,Vendor indemnifies customer for third party claims.,Fees are due electronically within fifteen days.,0
+P015,All source code created is work made for hire.,Neither party is liable for special punitive damages.,0
+P016,Performance obligations are suspended during earthquakes or war.,Each party keeps ownership of preexisting intellectual property.,0
+P017,Employee shall not solicit company clients after termination.,This agreement is governed by the laws of Texas.,0
+P018,Any controversy shall be finally settled by arbitration.,Unauthorized disclosure of confidential data must be reported immediately.,0
+P019,The agreement terminates automatically if licenses are revoked.,The contractor shall not engage with direct competitors.,0
+P020,Reimbursable expenses require prior written approval.,Parties must mediate disputes before arbitration proceedings.,0
+P021,The recipient must return confidential materials on request.,Confidential documents shall be used only for contract performance and returned upon request.,1
+P022,If breach is not cured within ten days the nonbreaching party may terminate.,Failure to cure material default in ten days allows termination by the other party.,1
+P023,Total liability shall not exceed fees paid in the previous twelve months.,Aggregate damages are capped at fees paid over the prior year.,1
+P024,Parties agree that disputes will be resolved by AAA arbitration.,Any dispute will be settled under AAA commercial arbitration procedures.,1
+P025,Preexisting intellectual property remains with its original owner.,Each party retains ownership of intellectual property created before this agreement.,1
+P026,This contract is governed by Florida law.,Consultant shall not solicit customers for eighteen months.,0
+P027,Late invoice submissions after ninety days may be rejected.,Either party shall defend the other from third party IP claims.,0
+P028,Confidential information must be protected for five years.,Invoices are due and payable within fifteen days.,0
+P029,Performance is excused for events beyond reasonable control.,Force majeure events suspend contractual obligations temporarily.,1
+P030,Consultant may not provide competing services during the project.,Contractor agrees not to work for named competitors during project term.,1

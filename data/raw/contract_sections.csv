@@ -1,0 +1,41 @@
+clause_id,contract_id,section_label,clause_text
+C001,CT001,confidentiality,The receiving party shall keep all confidential information strictly confidential and shall not disclose it to any third party.
+C002,CT001,termination,Either party may terminate this agreement with thirty days written notice if the other party materially breaches its obligations.
+C003,CT001,payment,The client shall pay all undisputed invoices within thirty days from the invoice date.
+C004,CT001,liability,In no event shall either party be liable for indirect incidental or consequential damages.
+C005,CT001,governing_law,This agreement shall be governed by and construed in accordance with the laws of the State of New York.
+C006,CT002,confidentiality,Each party agrees to protect proprietary information using the same degree of care used for its own confidential records.
+C007,CT002,termination,This contract may be terminated immediately for cause including insolvency fraud or repeated service failures.
+C008,CT002,payment,Late payments shall incur interest at one percent per month until fully paid.
+C009,CT002,liability,The aggregate liability of the service provider shall not exceed the fees paid under this agreement in the prior twelve months.
+C010,CT002,dispute_resolution,Any dispute arising out of this agreement shall first be submitted to mediation before binding arbitration.
+C011,CT003,indemnity,The supplier shall indemnify defend and hold harmless the customer from third party claims arising from supplier negligence.
+C012,CT003,intellectual_property,All intellectual property developed under this agreement shall remain the exclusive property of the client.
+C013,CT003,force_majeure,Neither party shall be liable for delay or failure caused by events beyond reasonable control including natural disasters or war.
+C014,CT003,non_compete,During the term and for one year thereafter the contractor shall not provide competing services to direct competitors of the client.
+C015,CT003,governing_law,The laws of California excluding conflict of law rules shall govern this contract.
+C016,CT004,confidentiality,Confidential materials may be used solely for performance of this agreement and shall be returned upon request.
+C017,CT004,termination,The customer may terminate for convenience upon sixty days prior written notice.
+C018,CT004,payment,Fees are due within fifteen days and payment shall be made electronically to the designated account.
+C019,CT004,liability,Except for gross negligence liability is limited to direct damages proven in court.
+C020,CT004,dispute_resolution,Parties agree that disputes shall be resolved by arbitration conducted under AAA commercial rules.
+C021,CT005,indemnity,Contractor agrees to indemnify the company against claims resulting from breach of confidentiality obligations.
+C022,CT005,intellectual_property,Preexisting intellectual property of each party remains owned by that party and no transfer is implied.
+C023,CT005,force_majeure,Performance obligations are suspended during force majeure events such as flood earthquake or governmental action.
+C024,CT005,non_compete,Employee shall not solicit company clients for eighteen months after employment ends.
+C025,CT005,payment,Reimbursable expenses require prior written approval and valid receipts.
+C026,CT006,confidentiality,Nonpublic technical and business information disclosed under this agreement must be kept confidential for five years.
+C027,CT006,termination,If a party fails to cure a material breach within ten days the nonbreaching party may terminate this agreement.
+C028,CT006,liability,Neither party is responsible for special punitive or exemplary damages whether in contract or tort.
+C029,CT006,governing_law,This contract is governed by the laws of Texas and venue lies in Dallas County courts.
+C030,CT006,dispute_resolution,Disputes shall be escalated to executive negotiation before mediation and arbitration.
+C031,CT007,indemnity,Vendor will defend and indemnify customer from claims alleging bodily injury caused by vendor operations.
+C032,CT007,intellectual_property,All source code and documentation produced under this statement of work are works made for hire.
+C033,CT007,force_majeure,Neither party will be in default due to embargo labor strikes pandemics or other causes beyond reasonable control.
+C034,CT007,non_compete,Consultant shall not engage with named competitors during the project period without written consent.
+C035,CT007,payment,Invoices submitted after ninety days of service delivery may be rejected by the client.
+C036,CT008,confidentiality,The recipient must immediately notify the disclosing party of any unauthorized use or disclosure of confidential data.
+C037,CT008,termination,The agreement terminates automatically if required licenses are revoked by regulatory authorities.
+C038,CT008,liability,Total liability under this agreement shall not exceed two times the total fees paid.
+C039,CT008,governing_law,This agreement and all disputes are governed by Florida law.
+C040,CT008,dispute_resolution,Any controversy shall be finally settled by binding arbitration in Chicago Illinois.

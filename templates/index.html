@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legal Clause Matcher</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Legal Clause Similarity and Section Matching</h1>
+    <p class="subtitle">TF-IDF + Machine Learning academic project demo</p>
+
+    <section class="card">
+      <h2>Contract Section Matching</h2>
+      <form method="post" action="/section-match">
+        <label for="clause_text">Clause Text</label>
+        <textarea id="clause_text" name="clause_text" rows="5" placeholder="Enter legal clause text here...">{{ clause_text or '' }}</textarea>
+
+        <label for="top_k">Top K Predictions</label>
+        <input id="top_k" name="top_k" type="number" min="1" max="10" value="{{ top_k or 3 }}">
+
+        <button type="submit">Match Section</button>
+      </form>
+
+      {% if section_error %}
+      <p class="error">{{ section_error }}</p>
+      {% endif %}
+
+      {% if section_predictions %}
+      <div class="results">
+        <h3>Predictions</h3>
+        <ul>
+          {% for label, score in section_predictions %}
+          <li><strong>{{ label }}</strong> - {{ "%.4f"|format(score) }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </section>
+
+    <section class="card">
+      <h2>Clause Similarity Detection</h2>
+      <form method="post" action="/similarity">
+        <label for="clause_a">Clause A</label>
+        <textarea id="clause_a" name="clause_a" rows="4" placeholder="Enter first clause...">{{ clause_a or '' }}</textarea>
+
+        <label for="clause_b">Clause B</label>
+        <textarea id="clause_b" name="clause_b" rows="4" placeholder="Enter second clause...">{{ clause_b or '' }}</textarea>
+
+        <label for="threshold">Threshold (0.0 - 1.0)</label>
+        <input id="threshold" name="threshold" type="number" step="0.01" min="0" max="1" value="{{ threshold if threshold is not none else 0.5 }}">
+
+        <button type="submit">Check Similarity</button>
+      </form>
+
+      {% if similarity_error %}
+      <p class="error">{{ similarity_error }}</p>
+      {% endif %}
+
+      {% if similarity_probability is defined and similarity_probability is not none %}
+      <div class="results">
+        <h3>Result</h3>
+        <p>Similarity Probability: <strong>{{ "%.4f"|format(similarity_probability) }}</strong></p>
+        <p>Predicted Similar: <strong>{{ 'Yes' if similarity_decision else 'No' }}</strong></p>
+      </div>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>
